@@ -92,7 +92,7 @@ Requisitos: Docker Desktop, Python 3.12 y Git.
 ## Datos del laboratorio
 
 - **Datos maestros:** 10 proveedores, 20 clientes, 50 productos en 5 categorías y 3 almacenes.
-- **Transacciones:** junio a noviembre de 2026, con 116 ventas en tendencia creciente y 30 compras.
+- **Transacciones:** junio a noviembre de 2026, con 114 ventas en tendencia creciente y 30 compras.
 - **Escenario:** una distribuidora con quiebres de stock frecuentes; muchas ventas se entregan parcialmente y dejan *backorders*.
 
 Defectos conocidos, conservados a propósito como casos de calidad de datos:
