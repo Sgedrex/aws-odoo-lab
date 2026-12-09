@@ -31,8 +31,8 @@ El ERP se queda fuera de AWS a propósito: reproduce el caso común en una empre
 | Semana | Tema | Estado |
 | --- | --- | --- |
 | 1 | Fundamentos de AWS y protección de la cuenta | Completada |
-| 2 | Odoo Community como fuente de datos | En curso |
-| 3 | Extracción por la API JSON-2 | Pendiente |
+| 2 | Odoo Community como fuente de datos | Completada |
+| 3 | Extracción por la API JSON-2 | En curso |
 | 4 | Amazon S3, Data Lake y Terraform | Pendiente |
 | 5 | AWS Glue y transformación | Pendiente |
 | 6 | Amazon Athena y SQL analítico | Pendiente |
